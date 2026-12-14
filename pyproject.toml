@@ -1,0 +1,23 @@
+[project]
+name = "zomato-data-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Badal Kumar", email = "bk82623@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "databricks-sql-connector>=4.9.0",
+    "dbt-databricks>=1.13.1",
+    "dotenv>=0.9.9",
+    "google-genai>=3.9.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+zomato-data-pipeline = "zomato_data_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
